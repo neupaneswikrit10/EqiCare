@@ -1,0 +1,8 @@
+/private_uploads/
+/db.php
+/test_db.php
+/admin/create_admin.php
+/.dist/
+/.php-preview-router.php
+*.sql
+*.log
